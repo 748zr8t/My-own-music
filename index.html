@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Faceless Boss Theme</title>
+</head>
+<body>
+  <h2>Скачивание начнется автоматически...</h2>
+  <script>
+    window.onload = function() {
+      const element = document.createElement('a');
+      element.setAttribute('href', 'faceless_theme.mp3');
+      element.setAttribute('download', 'faceless_theme.mp3');
+      document.body.appendChild(element);
+      element.click();
+      document.body.removeChild(element);
+    }
+  </script>
+</body>
+</html>
